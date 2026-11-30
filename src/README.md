@@ -1,7 +1,6 @@
 # 📦 Sistema de Pedidos (Order System)
 
-Exercício prático em **Java puro** desenvolvido para praticar Programação Orientada a Objetos (POO), composição de objetos, enumerações (`enum`), listas e leitura de dados via console.
-
+Exercício prático em **Java puro** desenvolvido durante os estudos de Programação Orientada a Objetos (POO) no curso do **Prof. Nelio Alves** (Udemy).
 ## 📋 Enunciado
 
 Ler os dados de um pedido com `N` itens (`N` fornecido pelo usuário). Depois, exibir um sumário do pedido com os dados do cliente, status, itens e valor total, registrando o instante do pedido com `new Date()`.
