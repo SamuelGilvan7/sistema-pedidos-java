@@ -1,0 +1,14 @@
+# Arquivos compilados
+*.class
+out/
+target/
+bin/
+
+# Arquivos de configuração do IntelliJ / IDEs
+.idea/
+*.iml
+.vscode/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
